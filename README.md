@@ -16,4 +16,4 @@ The observed issue highlights the importance of clear pricing communication in m
 
 This redesign focuses on transparency, clarity, and user-centered design principles.
 
-OUTPUT:
+OUTPUT:<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/a1ed83fb-d5af-4041-8def-b705de3a0f98" />
